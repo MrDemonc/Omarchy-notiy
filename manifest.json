@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "omarchy-notify",
+  "name": "Omarchy Notify",
+  "version": "1.0.0",
+  "author": "demonc",
+  "description": "Droplet popup notifications and notification center for Omarchy (Quickshell).",
+  "kinds": ["bar-widget", "service"],
+  "entryPoints": {
+    "barWidget": "NotifyWidget.qml",
+    "service": "NotifyService.qml"
+  },
+  "barWidget": {
+    "displayName": "Notifications",
+    "description": "Status bar notification counter and notification center panel with sound alerts and DND.",
+    "defaultSection": "right",
+    "exclusive": false
+  },
+  "service": {
+    "displayName": "Notification Server",
+    "description": "Freedesktop DBus notification server daemon with water-drop toasts and audio chime."
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.notifications"
+  },
+  "dependencies": {
+    "quickshell": ">=0.1.0"
+  }
+}
